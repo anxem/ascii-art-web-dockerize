@@ -1,0 +1,30 @@
+{{define "ascii"}}
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<link rel="stylesheet" href="/static/ascii.css" />
+		<title>Ascii Generated</title>
+	</head>
+	<body>
+		<main class="container">
+			<div class="result-header">
+				<span class="badge">Output Ready</span>
+				<h1>RESULT</h1>
+			</div>
+
+			<pre class="ascii-output"><code>{{.Result}}</code></pre>
+
+			<div class="actions">
+				<a href="/" class="back-link">
+					<button type="button">Return to Home</button>
+				</a>
+			</div>
+		</main>
+	</body>
+</html>
+{{end}}

@@ -1,0 +1,61 @@
+{{define "index"}}
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<link rel="stylesheet" href="/static/index.css" />
+		<title>Home: Ascii-Art-Web</title>
+	</head>
+	<body>
+		<main class="page-shell">
+			<header class="Home">
+				<span class="eyebrow">Text to Banner Studio</span>
+				<h1>ASCII ART GENERATOR</h1>
+				<p class="subtitle">Turn plain text into crisp monospaced banners across classic styles.</p>
+			</header>
+
+			<form action="/ascii-art" method="post" class="generator-form">
+				<div class="Text">
+					<div class="Input">
+						<label for="textInput">Input your text here</label>
+					</div>
+					<textarea
+						name="textInput"
+						id="textInput"
+						placeholder="Type or paste your text..."
+						required
+					></textarea>
+
+					<fieldset class="banner-fieldset">
+						<legend class="banner-legend">Choose a banner style</legend>
+						<div class="radio-group">
+							<label class="radio-option" for="standard">
+								<input type="radio" id="standard" name="bannerType" value="standard" checked />
+								<span>Standard</span>
+							</label>
+
+							<label class="radio-option" for="shadow">
+								<input type="radio" id="shadow" name="bannerType" value="shadow" />
+								<span>Shadow</span>
+							</label>
+
+							<label class="radio-option" for="thinkertoy">
+								<input type="radio" id="thinkertoy" name="bannerType" value="thinkertoy" />
+								<span>Thinkertoy</span>
+							</label>
+						</div>
+					</fieldset>
+				</div>
+
+				<div class="Button">
+					<button type="submit">Generate Ascii</button>
+				</div>
+			</form>
+		</main>
+	</body>
+</html>
+{{end}}
